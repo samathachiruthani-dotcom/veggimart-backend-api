@@ -1,0 +1,12 @@
+# Hide secrets
+src/main/resources/application.properties
+
+# Hide build files
+target/
+*.class
+*.jar
+*.zip
+
+# Hide IDE files
+.idea/
+*.iml
